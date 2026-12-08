@@ -32,6 +32,16 @@ The bilingual documentation update places English first and Portuguese below in 
 
 ---
 
+## Branch governance adoption — 2026-12-07
+
+Docs/config candidate from development `25d01f78918dfb841a2f751a735a849826a30b55`. Retain bot PRs and export boundaries. No runtime, administrative or ref changes. Rollback by reviewed revert.
+
+## Branch governance adoption — CI correction
+
+The previous candidate failed bilingual documentation checks (`scripts/test_bilingual_docs.py`, Python 3.11/3.13 and publication jobs). Preserve English-first and equivalent PT-BR sections with the required anchors. No test relaxation; rerun exact-head CI.
+
+---
+
 <a id="portugues"></a>
 
 # Continuidade — 20/11/2026
@@ -62,7 +72,10 @@ continuam excluídos. Mudanças futuras na instalação local precisam de envio 
 PR7 integrou atualizações de dependências e a correção LF do FSR no Windows; testes, revisão e CI passaram.
 A atualização bilíngue coloca inglês primeiro e português abaixo nos mesmos arquivos.
 
+## Adoção da governança — 07/12/2026
 
-## Branch governance adoption — 2026-12-07
+Candidata documental da development `25d01f78918dfb841a2f751a735a849826a30b55`. Preserve PRs dos bots e limites da exportação. Sem alterações de runtime, administrativas ou de refs. Reversão por revert revisado.
 
-Documentation/configuration candidate from development `25d01f78918dfb841a2f751a735a849826a30b55`. Preserve existing bot PRs and public/private export boundaries. Review exact candidate checks before development integration; rollback by reviewed revert. No runtime, permission, release or ref deletion changes.
+## Adoção da governança — correção de CI
+
+A candidata anterior falhou nas verificações de documentação bilíngue. Preserve inglês primeiro e português equivalente com as âncoras obrigatórias. Nenhum teste foi flexibilizado; reexecute o CI do SHA exato.

@@ -35,6 +35,14 @@ The port is not yet a complete campaign delivery or a guarantee of constant 60 F
 
 ---
 
+## Branch governance adoption
+
+- [x] Prepare repository-specific policy and recovery inventory.
+- [x] Restore bilingual policy layout without weakening tests.
+- [ ] Verify exact candidate CI, owner-managed protections and semantic legacy cleanup.
+
+---
+
 <a id="portugues"></a>
 
 # Roadmap
@@ -70,8 +78,8 @@ The port is not yet a complete campaign delivery or a guarantee of constant 60 F
 
 O port ainda não é uma entrega de campanha integral nem uma garantia de 60 FPS constantes.
 
+## Adoção da governança de branches
 
-## Branch governance adoption
-
-- [x] Prepare repository-specific policy and recovery inventory.
-- [ ] Verify exact candidate CI, owner-managed protections and semantic legacy cleanup.
+- [x] Preparar política específica e inventário de recuperação.
+- [x] Restaurar formato bilíngue sem enfraquecer testes.
+- [ ] Verificar CI da candidata, proteções do proprietário e limpeza semântica.
