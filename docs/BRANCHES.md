@@ -35,6 +35,10 @@ Development baseline 25d01f78918dfb841a2f751a735a849826a30b55. All refs retained
 
 ---
 
+## Read-only policy validation
+
+Vendored from CHAD reference commit `06bcd5f3694ee05420798760f80ec03824482c86`. Run `python scripts/branch_governance.py docs/branch-governance.json`; optional `--inventory` accepts a JSON list of unique branch names. Existing CI runs seven contract tests. Reports are advisory, not deletion approval, equivalence proof or settings enforcement. Keep local exceptions and stronger gates.
+
 <a id="portugues"></a>
 
 # Chad Branch Governance v1.0 — CSOTN Saturn
@@ -65,3 +69,7 @@ Base de development 25d01f78918dfb841a2f751a735a849826a30b55. Todas as refs pres
 | `development` | `25d01f78918dfb841a2f751a735a849826a30b55` | não reportada como protegida |
 | `feat/autoverify-final-release` | `87e28ab6cbc11daa6afa5bc65d5fa96fe901bde9` | não reportada como protegida |
 | `main` | `c0a656d66f3663d2f646cdcca65ec3d66e16149a` | não reportada como protegida |
+
+## Validação consultiva
+
+Código da revisão CHAD `06bcd5f3694ee05420798760f80ec03824482c86`. Execute `python scripts/branch_governance.py docs/branch-governance.json`; a opção `--inventory` recebe lista JSON de nomes únicos. Sete testes no CI existente. Relatório consultivo, sem aprovação de exclusão, prova de equivalência ou aplicação administrativa. Preserve exceções locais e regras mais fortes.

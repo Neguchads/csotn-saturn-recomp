@@ -46,6 +46,10 @@ The previous candidate failed bilingual documentation checks (`scripts/test_bili
 
 Head `28484c8571b43f83e4829fdd9d74257eb3a8a108` passed Python and both runtime jobs; publication failed solely on `.github/branch-governance.json` outside the approved export selection. Move the config into `docs/branch-governance.json` rather than weakening the allowlist. Exact-head CI pending.
 
+## Read-only validator adoption
+
+Source: CHAD `06bcd5f3694ee05420798760f80ec03824482c86`; previous candidate `e6e0f7801c4d663a1c519a33011167ce9ff716f7`. Existing CI runs contract tests; no new workflow, permissions, cleanup or runtime change. Exact-head CI pending. Rollback by reviewed revert.
+
 <a id="portugues"></a>
 
 # Continuidade — 20/11/2026
@@ -87,3 +91,7 @@ A candidata anterior falhou nas verificações de documentação bilíngue. Pres
 ## Verificação de publicação
 
 A revisão `28484c8571b43f83e4829fdd9d74257eb3a8a108` passou nos jobs Python e de runtime; publicação falhou pelo JSON fora da seleção autorizada. Mover a configuração para `docs/branch-governance.json`, sem flexibilizar a lista. CI da nova revisão pendente.
+
+## Adoção do validador consultivo
+
+Origem CHAD `06bcd5f3694ee05420798760f80ec03824482c86`; candidata anterior `e6e0f7801c4d663a1c519a33011167ce9ff716f7`. CI existente executa os testes. Sem novo workflow, permissões, exclusão ou alterações de runtime. CI pendente; reversão por revert revisado.
