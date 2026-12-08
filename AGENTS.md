@@ -18,6 +18,12 @@ Keep commands, paths, attribution and validation limits equivalent between langu
 
 ---
 
+## Branch lifecycle
+
+Follow [Chad Branch Governance](docs/BRANCHES.md); preserve export boundaries, existing evidence gates and upstream licenses. Agents must not delete refs or change administration.
+
+---
+
 <a id="portugues"></a>
 
 # Continuidade
@@ -34,3 +40,7 @@ Não prometer campanha integral/60FPS com base em build ou testes de código.
 
 Mantenha a documentação pública no mesmo arquivo, inglês primeiro e português do Brasil abaixo.
 Preserve comandos, caminhos, atribuições e limites de validação equivalentes entre os idiomas.
+
+## Ciclo de branches
+
+Siga [Chad Branch Governance](docs/BRANCHES.md); preserve limites de exportação, validações e licenças upstream. Agentes não excluem refs nem alteram administração.

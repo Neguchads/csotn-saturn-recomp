@@ -32,6 +32,24 @@ The bilingual documentation update places English first and Portuguese below in 
 
 ---
 
+## Branch governance adoption — 2026-12-07
+
+Docs/config candidate from development `25d01f78918dfb841a2f751a735a849826a30b55`. Retain bot PRs and export boundaries. No runtime, administrative or ref changes. Rollback by reviewed revert.
+
+## Branch governance adoption — CI correction
+
+The previous candidate failed bilingual documentation checks (`scripts/test_bilingual_docs.py`, Python 3.11/3.13 and publication jobs). Preserve English-first and equivalent PT-BR sections with the required anchors. No test relaxation; rerun exact-head CI.
+
+---
+
+## Publication check follow-up
+
+Head `28484c8571b43f83e4829fdd9d74257eb3a8a108` passed Python and both runtime jobs; publication failed solely on `.github/branch-governance.json` outside the approved export selection. Move the config into `docs/branch-governance.json` rather than weakening the allowlist. Exact-head CI pending.
+
+## Read-only validator adoption
+
+Source: CHAD `06bcd5f3694ee05420798760f80ec03824482c86`; previous candidate `e6e0f7801c4d663a1c519a33011167ce9ff716f7`. Existing CI runs contract tests; no new workflow, permissions, cleanup or runtime change. Exact-head CI pending. Rollback by reviewed revert.
+
 <a id="portugues"></a>
 
 # Continuidade — 20/11/2026
@@ -61,3 +79,19 @@ continuam excluídos. Mudanças futuras na instalação local precisam de envio 
 
 PR7 integrou atualizações de dependências e a correção LF do FSR no Windows; testes, revisão e CI passaram.
 A atualização bilíngue coloca inglês primeiro e português abaixo nos mesmos arquivos.
+
+## Adoção da governança — 07/12/2026
+
+Candidata documental da development `25d01f78918dfb841a2f751a735a849826a30b55`. Preserve PRs dos bots e limites da exportação. Sem alterações de runtime, administrativas ou de refs. Reversão por revert revisado.
+
+## Adoção da governança — correção de CI
+
+A candidata anterior falhou nas verificações de documentação bilíngue. Preserve inglês primeiro e português equivalente com as âncoras obrigatórias. Nenhum teste foi flexibilizado; reexecute o CI do SHA exato.
+
+## Verificação de publicação
+
+A revisão `28484c8571b43f83e4829fdd9d74257eb3a8a108` passou nos jobs Python e de runtime; publicação falhou pelo JSON fora da seleção autorizada. Mover a configuração para `docs/branch-governance.json`, sem flexibilizar a lista. CI da nova revisão pendente.
+
+## Adoção do validador consultivo
+
+Origem CHAD `06bcd5f3694ee05420798760f80ec03824482c86`; candidata anterior `e6e0f7801c4d663a1c519a33011167ce9ff716f7`. CI existente executa os testes. Sem novo workflow, permissões, exclusão ou alterações de runtime. CI pendente; reversão por revert revisado.

@@ -35,6 +35,19 @@ The port is not yet a complete campaign delivery or a guarantee of constant 60 F
 
 ---
 
+## Branch governance adoption
+
+- [x] Prepare repository-specific policy and recovery inventory.
+- [x] Restore bilingual policy layout without weakening tests.
+- [ ] Verify exact candidate CI, owner-managed protections and semantic legacy cleanup.
+
+---
+
+- [x] Place public advisory JSON under the existing approved docs directory; preserve publication allowlist.
+
+- [x] Vendor the read-only CHAD governance validator and seven contract tests.
+- [ ] Verify exact new-head CI and independent review.
+
 <a id="portugues"></a>
 
 # Roadmap
@@ -69,3 +82,14 @@ The port is not yet a complete campaign delivery or a guarantee of constant 60 F
 - Validar rotas, chefes, finais, cura e salvar/fechar/carregar nas salas.
 
 O port ainda não é uma entrega de campanha integral nem uma garantia de 60 FPS constantes.
+
+## Adoção da governança de branches
+
+- [x] Preparar política específica e inventário de recuperação.
+- [x] Restaurar formato bilíngue sem enfraquecer testes.
+- [ ] Verificar CI da candidata, proteções do proprietário e limpeza semântica.
+
+- [x] Colocar JSON consultivo público no diretório docs já autorizado; preservar lista de publicação.
+
+- [x] Incorporar validador consultivo CHAD e sete testes.
+- [ ] Verificar CI do novo SHA e revisão independente.
