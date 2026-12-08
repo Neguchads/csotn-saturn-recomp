@@ -61,3 +61,8 @@ continuam excluídos. Mudanças futuras na instalação local precisam de envio 
 
 PR7 integrou atualizações de dependências e a correção LF do FSR no Windows; testes, revisão e CI passaram.
 A atualização bilíngue coloca inglês primeiro e português abaixo nos mesmos arquivos.
+
+
+## Branch governance adoption — 2026-12-07
+
+Documentation/configuration candidate from development `25d01f78918dfb841a2f751a735a849826a30b55`. Preserve existing bot PRs and public/private export boundaries. Review exact candidate checks before development integration; rollback by reviewed revert. No runtime, permission, release or ref deletion changes.

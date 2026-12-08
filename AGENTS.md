@@ -34,3 +34,10 @@ Não prometer campanha integral/60FPS com base em build ou testes de código.
 
 Mantenha a documentação pública no mesmo arquivo, inglês primeiro e português do Brasil abaixo.
 Preserve comandos, caminhos, atribuições e limites de validação equivalentes entre os idiomas.
+
+
+## Branch lifecycle / Ciclo de branches
+
+Follow [Chad Branch Governance](docs/BRANCHES.md). Preserve the public export boundary, existing evidence gates and upstream licenses. Agents must not delete refs or change administrative settings.
+
+Siga [Chad Branch Governance](docs/BRANCHES.md). Preserve os limites da exportação pública, as validações e licenças upstream. Agentes não podem excluir refs nem modificar configurações administrativas.

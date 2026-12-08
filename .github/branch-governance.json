@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "project": "CSOTN Saturn",
+  "permanent": [
+    "main",
+    "development"
+  ],
+  "integration": "development",
+  "publication": "main",
+  "targetActiveTopics": 3,
+  "reviewAfterDays": 7,
+  "allowedPrefixes": [
+    "feat/",
+    "fix/",
+    "docs/",
+    "ci/",
+    "refactor/",
+    "security/",
+    "perf/",
+    "integration/"
+  ],
+  "exceptions": [
+    "dependabot/",
+    "archive/"
+  ],
+  "agentMayDeleteRefs": false,
+  "administrativeEnforcement": "owner-managed"
+}

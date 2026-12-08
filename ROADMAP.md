@@ -69,3 +69,9 @@ The port is not yet a complete campaign delivery or a guarantee of constant 60 F
 - Validar rotas, chefes, finais, cura e salvar/fechar/carregar nas salas.
 
 O port ainda não é uma entrega de campanha integral nem uma garantia de 60 FPS constantes.
+
+
+## Branch governance adoption
+
+- [x] Prepare repository-specific policy and recovery inventory.
+- [ ] Verify exact candidate CI, owner-managed protections and semantic legacy cleanup.
