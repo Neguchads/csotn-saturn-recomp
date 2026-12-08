@@ -42,6 +42,10 @@ The previous candidate failed bilingual documentation checks (`scripts/test_bili
 
 ---
 
+## Publication check follow-up
+
+Head `28484c8571b43f83e4829fdd9d74257eb3a8a108` passed Python and both runtime jobs; publication failed solely on `.github/branch-governance.json` outside the approved export selection. Move the config into `docs/branch-governance.json` rather than weakening the allowlist. Exact-head CI pending.
+
 <a id="portugues"></a>
 
 # Continuidade — 20/11/2026
@@ -79,3 +83,7 @@ Candidata documental da development `25d01f78918dfb841a2f751a735a849826a30b55`. 
 ## Adoção da governança — correção de CI
 
 A candidata anterior falhou nas verificações de documentação bilíngue. Preserve inglês primeiro e português equivalente com as âncoras obrigatórias. Nenhum teste foi flexibilizado; reexecute o CI do SHA exato.
+
+## Verificação de publicação
+
+A revisão `28484c8571b43f83e4829fdd9d74257eb3a8a108` passou nos jobs Python e de runtime; publicação falhou pelo JSON fora da seleção autorizada. Mover a configuração para `docs/branch-governance.json`, sem flexibilizar a lista. CI da nova revisão pendente.

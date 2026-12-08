@@ -12,7 +12,7 @@ Keep the three active Dependabot PRs #20/#21/#22 intact; review current target a
 
 Require PR-based development integration, applicable CI, resolved discussions, independent review where required, provenance and owner-only release approval. Preserve the separate public export boundary and upstream attribution; no ROM, BIOS, private saves, generated disc code or private map markers. Synthetic/offscreen tests do not certify campaign or performance. Both permanent refs were reported unprotected at the checkpoint; verify and configure actual rules through owner-managed GitHub administration, not by inference from this policy.
 
-Machine-readable advisory policy: .github/branch-governance.json. No new agent authority.
+Machine-readable advisory policy: docs/branch-governance.json. No new agent authority.
 
 ## Recovery inventory — 2026-12-07
 
@@ -45,7 +45,7 @@ Preserve os PRs Dependabot #20/#21/#22; revise destino e checks do SHA exato ant
 
 Exija integração por PR em development, CI aplicável, discussões resolvidas, revisão independente quando obrigatória, procedência e aprovação humana para release. Preserve a separação da exportação pública e as licenças upstream; sem ROM, BIOS, saves privados, código gerado do disco ou marcadores privados. Testes sintéticos/offscreen não certificam campanha nem desempenho. As permanentes foram reportadas sem proteção neste checkpoint; verifique e configure as regras reais na administração do GitHub, sem inferir proteção deste documento.
 
-Configuração consultiva: .github/branch-governance.json. Sem novas autorizações para agentes.
+Configuração consultiva: docs/branch-governance.json. Sem novas autorizações para agentes.
 
 ## Inventário de recuperação — 2026-12-07
 
